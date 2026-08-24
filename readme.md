@@ -1,7 +1,9 @@
 <div align="center">
 
-# 💸 DinDin
-### Controle Financeiro Inteligente de Alta Performance
+<img src="../public/logo.svg" alt="DinDin Logo" height="64" style="margin-bottom: 8px;" />
+
+# DinDin
+### Central de Planejamento e Controle Financeiro de Alta Performance
 
 [![Status](https://img.shields.io/badge/status-beta-orange?style=for-the-badge&logo=statuspage&logoColor=white)](https://github.com)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
@@ -12,164 +14,114 @@
 
 </div>
 
+O **DinDin** é um planejador financeiro pessoal que nasceu de uma necessidade real do desenvolvedor: a busca por uma ferramenta que proporcionasse organização rigorosa, simplicidade visual e controle tático ativo sobre o dinheiro, livre das distrações de planilhas complexas ou aplicativos genéricos.
+
+Para assegurar **privacidade absoluta e controle total de dados**, a plataforma foi projetada sob o princípio da segurança por design, o que significa que o sistema **não possui qualquer tipo de conexão, integração ou vínculo automatizado com contas ou APIs de instituições bancárias**.
+
+O propósito do DinDin é ser um livro-caixa inteligente e interativo de alta usabilidade, focado no registro ativo de suas movimentações passadas e no agendamento de seus compromissos futuros. A partir desses dados inseridos de forma controlada por você, a plataforma gera relatórios analíticos dinâmicos, gráficos de consumo e projeções temporais de fluxo de caixa para guiar o seu planejamento financeiro de forma ativa, segura e altamente previsível.
+
+
 ---
 
 > [!WARNING]
-> **Este projeto está em fase ativa de desenvolvimento (Versão Beta).**
-> Funcionalidades estão sendo iteradas continuamente. Oscilações de comportamento ou indisponibilidades pontuais podem ocorrer.
+> **Este projeto é proprietário (Código Privado) e está em fase ativa de desenvolvimento (Versão Beta).**
+> Funcionalidades estão sendo iteradas continuamente. Oscilações de comportamento ou indisponibilidades pontuais podem ocorrer no ambiente de demonstração.
 >
-> Encontrou um bug ou tem uma sugestão? Seu feedback é parte essencial do desenvolvimento.
+> Encontrou um bug ou tem uma sugestão de usabilidade? Seu feedback é parte essencial do desenvolvimento.
 > **[→ Abrir o Formulário de Feedback e Sugestões](https://docs.google.com/forms/d/e/1FAIpQLSfaRdefJx-2gDnsIzGJre2KArNhH1x2Cnce2aj3rX_PDFfxvA/viewform?usp=dialog)**
 
 ---
 
 ## O Problema
 
-A maioria dos gerenciadores financeiros pessoais compartilha os mesmos pontos de atrito:
+A maioria dos gerenciadores financeiros pessoais falha ao tentar equilibrar usabilidade e precisão técnica, apresentando os seguintes pontos de atrito:
 
-- **Inserção manual cansativa** — cada transação digitada individualmente, sem aproveitamento de extratos bancários existentes.
-- **Projeção de caixa incompleta** — gastos de cartão de crédito fragmentados em parcelas futuras raramente aparecem na visão de planejamento junto com as contas a pagar.
-- **Mistura de regimes** — histórico realizado e planejamento futuro convivem na mesma lista sem distinção visual, gerando ruído e decisões equivocadas.
-- **Ausência de integridade contábil** — saldos exibidos frequentemente divergem dos reais porque a reconciliação não é automática.
+*   **Inserção manual cansativa:** Exigência de digitação manual de cada transação de forma isolada, ignorando a existência de extratos bancários digitais.
+*   **Projeção de caixa incompleta:** Gastos parcelados de cartão de crédito e faturas futuras raramente aparecem na visão de planejamento junto com as contas a pagar padrão.
+*   **Mistura de regimes contábeis:** O histórico de transações que já aconteceram e as estimativas futuras convivem na mesma linha do tempo sem distinção visual, gerando ruído e decisões equivocadas.
+*   **Visual poluído e cansativo:** Interfaces datadas com excesso de cores berrantes que geram fadiga de uso durante revisões financeiras prolongadas.
 
 ---
 
 ## A Solução
 
-**DinDin** é uma central de comando financeiro que unifica dois regimes contábeis em uma única interface coerente:
+O **DinDin** é uma central de comando financeiro que unifica o histórico de liquidações ao planejamento tático de despesas futuras em uma única interface:
 
-- **Regime de Caixa** — o histórico do que já aconteceu: transações liquidadas, faturas pagas, extratos conciliados.
-- **Regime de Competência** — o mapa do que está por vir: parcelas futuras, faturas abertas, despesas recorrentes e projeções de saldo.
+*   **Regime de Caixa (Passado):** O extrato do que já foi realizado — transações conciliadas, faturas pagas e comprovantes anexados.
+*   **Regime de Competência (Futuro):** O mapa do fluxo de caixa projetado — parcelas de faturamento, faturas abertas de cartões, despesas recorrentes e previsões diárias de saldo.
 
-A separação é técnica e automática. O usuário vê o que importa para cada contexto — sem configuração manual de filtros complexos.
+A separação de visualização é técnica e automatizada. O usuário consome o que importa para cada contexto de forma limpa e sem filtros complexos.
 
 ---
 
 ## Funcionalidades de Destaque
 
-### 🔬 Importador Inteligente — Mesa de Cirurgia Financeira
+### 🔬 Importador OFX
+Upload de extratos bancários nos formatos **OFX** e **CSV** com interface de mapeamento visual interativo:
+*   Mapeamento de colunas arrastável (Click-to-Map) com detecção automática de cabeçalhos.
+*   Confronto inteligente de dados para identificar e impedir a importação de transações duplicadas (reconciliação passiva).
+*   Mecanismo de auto-fill que propaga classificações e categorias de lançamentos anteriores para itens idênticos de forma automática.
 
-Upload de extratos bancários nos formatos **OFX** e **CSV** com uma interface de mapeamento visual interativo. O sistema:
+### 💳 Cartões de Crédito
+Controle dinâmico de limites de crédito e faturas integradas por banco:
+*   Visualização de cartões em formato de carteira com controle de limite disponível atualizado em tempo real a cada compra ou estorno.
+*   Visualização detalhada de faturas por competência: abas de faturas **abertas**, **fechadas**, **vencidas** e **futuras**.
+*   **Conciliação em Lote:** O pagamento de uma fatura gera uma Transação Mestre única no extrato bancário, liquida em lote todas as compras filhas do período no banco de dados e restabelece o limite do cartão instantaneamente.
 
-- detecta colunas automaticamente e permite remapeamento manual antes da importação;
-- confronta os lançamentos importados com transações já existentes para sugerir reconciliações e evitar duplicatas;
-- propaga categorias de lançamentos anteriores com base em descrição e fornecedor, eliminando trabalho repetitivo.
+### 📅 Fluxo de Caixa
+Linha do tempo diária organizada de forma cronológica com indicadores de saúde financeira:
+*   Visualização da **evolução do saldo futuro** dia a dia com base em receitas e despesas previstas (PENDING).
+*   Status de vencimento dinâmicos e coloridos (`Vencido`, `Hoje`, `Em breve`, `Agendado`) calculados de forma ultra-rápida em memória.
+*   Sinalização de urgência com ícones e backgrounds circulares semânticos de alta legibilidade na extrema esquerda das linhas.
 
----
-
-### 💳 Arquitetura de Cartões de Crédito
-
-Gestão de cartões de crédito e débito com visualização estilo **Apple Wallet**. O sistema mantém:
-
-- controle em tempo real do **limite disponível** por cartão, atualizado automaticamente a cada compra e pagamento;
-- visão separada de faturas por competência — **abertas**, **fechadas**, **vencidas** e **futuras**;
-- **conciliação atômica**: ao registrar o pagamento de uma fatura, todas as compras do período são liquidadas automaticamente e o limite é restaurado. Se o pagamento for desfeito, a operação reverte integralmente.
-
----
-
-### 📅 Fluxo de Caixa Temporal
-
-Linha do tempo financeira com agrupamento de compromissos por data de vencimento. Permite:
-
-- visualizar a **evolução do saldo** ao longo de semanas ou meses à frente;
-- identificar **alertas preditivos** de vencimentos próximos e potenciais estouros de orçamento por categoria;
-- registrar ou ajustar previsões diretamente na linha do tempo sem abrir formulários adicionais.
+### 📊 Business Intelligence & Relatórios
+Central de inteligência analítica que traduz a massa de dados do banco em gráficos interativos e demonstrativos de exportação local:
+- **Raio-X de Categorias:** Gráfico de Donut que agrupa de forma automática as 5 maiores fontes de despesa e consolida as menores sob o marcador neutro "Outros", mantendo a legibilidade e evitando sobrecarga visual.
+- **Gráfico de Barras de Fornecedores:** Classificação horizontal que expõe de forma instantânea quais são os principais ralos e canais de escoamento financeiro do mês.
+- **Exportação de Relatórios PDF:** Geração local e instantânea de documentos de auditoria e extratos formatados (com suporte a modelos de Extrato Detalhado ou Resumo Gerencial).
 
 ---
 
-### 🎨 Interface Contemporânea
-
-Layout responsivo baseado em **Glassmorphism** — superfícies com transparência sutil, sombras bem calibradas e tipografia de alta legibilidade. O design é calibrado para minimizar a sobrecarga cognitiva em sessões de revisão financeira prolongadas, com:
-
-- modo de privacidade que oculta todos os valores monetários com um clique;
-- dashboard personalizável com widgets reordenáveis por drag-and-drop;
-- tema visual consistente em todas as views, do dashboard aos relatórios.
-
----
-
-## Stack Tecnológica
-
-| Camada | Tecnologia |
-|---|---|
-| Interface | React 18 + TypeScript 5 |
-| Estilização | Tailwind CSS 3 |
-| Build & Dev Server | Vite 5 |
-| Banco de Dados | PostgreSQL via Supabase |
-| Autenticação | Supabase Auth (JWT) |
-| Gráficos | Recharts |
-| Animações | Framer Motion |
-| Geração de PDF | jsPDF |
-| Parsing de Extratos | PapaParse |
-| Inteligência Artificial | Google GenAI |
-| Distribuição | Progressive Web App (PWA) |
+### 🧪 Simulações de Cenários
+Um ambiente de sandbox financeiro projetado para prever o impacto de decisões financeiras complexas antes de tomá-las no mundo real:
+- **Criação de Eventos Hipotéticos:** Inserção de receitas ou despesas simuladas (à vista ou parceladas) para rascunhar cenários como a compra de um veículo ou um aumento salarial estimado.
+- **Projeção de Impacto de 12 Meses:** Tabela de balanço e gráfico de tendência que demonstram como o saldo final se comportará em relação ao saldo real do usuário mês a mês, calculando a diferença (Delta) de forma reativa.
+- **Segurança de Dados (Isolamento):** Todo o processamento de simulação ocorre em uma camada isolada na memória, garantindo que nenhum teste ou rascunho de cenário altere o livro-caixa real das transações do usuário.
 
 ---
 
 ## Diferenciais de Engenharia
 
-### Ledger Contábil Confiável
+### Sincronização Temporizada de Preferências (Debounce)
+Para evitar que o banco de dados (Supabase) sofra sobrecarga de requisições de rede enquanto o usuário alterna rapidamente entre cores e temas nas configurações, o sistema aplica o padrão **Local-First com Debounce de 1.5 segundos**. A interface muda de cor instantaneamente (0ms de feedback visual), mas o salvamento de persistência em nuvem só é enviado ao banco após o usuário cessar os cliques por 1.5s, reduzindo em até 90% as chamadas de API.
 
-O controle de limites de cartão de crédito e a reversão de pagamentos de fatura são implementados diretamente como **triggers no banco de dados PostgreSQL**, não no código da aplicação. Isso garante que a integridade contábil seja mantida mesmo em cenários de falha parcial, acesso concorrente ou atualizações futuras no client-side.
+### Ledger Contábil e Triggers de Banco de Dados
+A integridade matemática do limite de cartões de crédito e o cascateamento reverso de deleções de faturas são implementados como **triggers transacionais em PL/pgSQL diretamente no banco de dados**, e não no cliente. Isso garante que, mesmo diante de instabilidades de rede no navegador, o banco de dados nunca caia em estados de inconsistência ou duplicação.
 
-### Saldos Derivados em Tempo Real
+### Evitando o Anti-padrão de Layout Shifts (Flickering)
+O carregamento da SPA utiliza uma **Guarda de Tempo Limite (Timeout Guard)** de 2.5 segundos na inicialização. Caso a rede oscile, o sistema aborta a espera ativa de rede, carrega as preferências salvas no `localStorage` de forma síncrona e destrava a tela de carregamento, garantindo que o usuário nunca fique preso em loaders infinitos e eliminando piscadas de estilos.
 
-Os saldos de contas bancárias são calculados por **views SQL otimizadas** que agregam receitas, despesas e transferências dinamicamente. Não há escrita redundante de saldos em tabelas separadas — o número que o usuário vê é sempre o resultado matemático exato das transações registradas.
-
-### Processamento Otimizado no Cliente
-
-Dados secundários do Dashboard — como alertas de orçamento por categoria, agenda de vencimentos dos próximos 7 dias e totais derivados — são calculados via **algoritmos em memória** sobre o payload já carregado, sem requisições HTTP adicionais. A estratégia reduz a latência percebida e o consumo de rede em sessões de revisão frequente.
-
-### Imutabilidade de Registros Auditados
-
-Transações consolidadas em faturas pagas são protegidas por **guards de imutabilidade** na camada de serviço. Qualquer tentativa de mutação financeira nesses registros é rejeitada com erro explícito antes de alcançar o banco de dados.
+### Segurança e Isolamento Multilocatário (Tenant Isolation)
+Toda a infraestrutura de arquivos e anexos de comprovantes no Supabase Storage utiliza **políticas RLS de isolamento de pastas baseadas no ID do usuário**. Um Usuário A é criptograficamente impossibilitado de listar ou ler arquivos de um Usuário B na borda do servidor, e os nomes dos arquivos são substituídos por UUIDs randômicos para neutralizar ataques de injeção de caminho (Path Traversal).
 
 ---
 
-## Screenshots
+## Stack Tecnológica
 
-> As capturas de tela abaixo serão atualizadas nas próximas versões estáveis.
-
-### Dashboard Principal
-
-![Dashboard Principal — Visão geral de saldo, transações recentes e widgets](url-da-imagem-dashboard)
-
----
-
-### Importador Inteligente
-
-![Importador Inteligente — Interface de mapeamento de colunas e reconciliação de extratos](url-da-imagem-importador)
-
----
-
-### Carteira de Cartões
-
-![Carteira de Cartões — Visão de faturas abertas, fechadas e controle de limite disponível](url-da-imagem-carteira)
-
----
-
-## Roadmap
-
-| Prioridade | Iniciativa |
-|---|---|
-| 🔵 Planejada | **Integração com Open Finance** — Conexão com APIs bancárias brasileiras para importação automática de extratos sem upload manual de arquivos |
-| 🔵 Planejada | **Relatórios de Patrimônio e Investimentos** — Visão consolidada de aportes, rendimentos e evolução de carteira de investimentos ao longo do tempo |
-| 🟡 Em avaliação | **Categorização Autônoma por IA** — Modelo de linguagem local para inferência automática de categorias a partir de descritivos bancários complexos e abreviados |
-| 🟡 Em avaliação | **Metas Financeiras com Simulação de Cenários** — Projeção de prazo e aportes necessários para atingir objetivos com base no fluxo de caixa atual e simulações de renda/despesa |
-
----
-
-## Acesso e Contato
-
-| Canal | Link |
-|---|---|
-| 🌐 Aplicação em produção | `https://dindin.app` *(em breve)* |
-| 🐛 Bugs e sugestões de produto | [Formulário de Feedback](https://docs.google.com/forms/d/e/1FAIpQLSfaRdefJx-2gDnsIzGJre2KArNhH1x2Cnce2aj3rX_PDFfxvA/viewform?usp=dialog) |
-| 📬 Contato com mantenedores | Abrir uma [Issue](https://github.com) neste repositório |
+*   **Frontend:** React 18 + TypeScript 5
+*   **Estilização:** Tailwind CSS 3 (Dynamic Variables + Dark Mode custom selectors)
+*   **Dev Server & Bundler:** Vite 5
+*   **Banco de Dados & Serverless:** PostgreSQL via Supabase (RLS Policies, Triggers e RPCs)
+*   **Mapeamento de Cores:** Canal Alfa dinâmico (RGB custom parameters)
+*   **Gráficos:** Recharts (grades de contraste adaptativo integradas via CSS)
+*   **Animações:** Framer Motion (transições `ease-out-expo` de 300ms)
+*   **Geração de PDF:** jsPDF (estrutura de relatórios gerenciais)
+*   **Segurança de Sessão:** Desmontagem Chaveada do React (`key={userId}`) no logout
 
 ---
 
 <div align="center">
 
-Feito com foco em integridade de dados e experiência do usuário.
+Feito com foco em integridade contábil, segurança da informação e performance de interface.
 
 </div>
