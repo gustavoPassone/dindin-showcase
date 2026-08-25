@@ -105,6 +105,12 @@ Digitação contínua e rápida de novos lançamentos manuais:
 *   Botão `Salvar e Novo` no rodapé do formulário que salva o registro atual e reseta os campos sem fechar o modal, com foco automático imediato no primeiro campo.
 *   Mini-ícones de tachinha (`Pin`) nos rótulos de *Data*, *Conta/Banco* e *Categoria* que permitem travar seletivamente quais valores serão mantidos no formulário seguinte.
 
+### 📅 Cronograma de Parcelas & Gestão de Escopo
+Controle visual e governança contábil na criação e edição de compras parceladas:
+*   **Resumo do Compromisso:** Visualização do horizonte completo de impacto no orçamento (`Mês Inicial → Mês Final`), valor total do bem e parcela mensal antes da gravação definitiva.
+*   **Grade de Cápsulas de Vencimentos:** Calendário compacto em pílulas (`1/10`, `2/10`...) que expõe o cronograma de vencimentos de forma limpa, eliminando tabelas repetitivas.
+*   **Seletor Triplo de Escopo na Edição:** Escolha precisa de aplicação ao editar qualquer parcela da série (`Apenas esta parcela`, `Desta em diante` ou `Todas as pendentes`), com destaque visual dinâmico dos meses afetados e proteção contábil rígida que impede a alteração retroativa de parcelas já efetivadas no passado.
+
 ### 📅 Fluxo de Caixa Temporal & Previsibilidade
 Linha do tempo diária organizada de forma cronológica com indicadores de saúde financeira:
 *   Visualização da **evolução do saldo futuro** dia a dia com base em receitas e despesas previstas (PENDING).
