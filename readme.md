@@ -62,6 +62,17 @@ Upload de extratos bancários com interface de mapeamento visual interativo:
 *   Confronto inteligente de dados para identificar e impedir a importação de transações duplicadas (reconciliação passiva).
 *   Mecanismo de auto-fill que propaga classificações e categorias de lançamentos anteriores para itens idênticos de forma automática.
 
+### 👨‍👩‍👧‍👦 DinDin Família — Finanças Compartilhadas
+Arquitetura multi-tenant desenhada para a gestão orçamentária conjunta de lares e casais sem comprometer a privacidade individual:
+*   **Alternância de Espaços (Workspace Switcher):** Transição com 1 clique entre o *Espaço Pessoal (100% Privado)* e o *Espaço Familiar (Compartilhado)* no topo da barra lateral ou cabeçalho fixo, mantendo isolamento estrito de dados contábeis.
+*   **Modelo de Visibilidade Hierárquica Piramidal (RBAC):**
+    *   **Proprietário (Dono):** Acesso à consolidação patrimonial completa e auditoria das movimentações de todos os integrantes da casa.
+    *   **Administrador:** Acompanhamento de membros e dependentes.
+    *   **Modo Casal / Visão Total:** O Dono pode conceder permissão de visualização financeira total para um Administrador específico, permitindo que ambos os cônjuges visualizem o saldo consolidado, extratos e cartões da casa com transparência mútua.
+    *   **Membro & Dependente:** Registram seus próprios gastos e acompanham o orçamento da casa ou visualizam mesadas de forma direcionada.
+*   **Acesso Estritamente de Leitura para Superiores:** Donos e Administradores possuem poder de auditoria e consolidação, mas não podem alterar, editar ou liquidar lançamentos criados por outros membros.
+*   **Central de Governança Familiar:** Página dedicada com código de convite amigável (`FAM-XXXXXX`), feed de atividades dos últimos 7 dias com paginação, relatórios de divisão de despesas nativos na página e modal de configurações com trava de segurança para exclusão.
+
 ### 💳 Cartões de Crédito & Débito e Faturas
 Central panorâmica de inteligência de crédito e controle prático de faturas:
 *   **Divisão 60/40 no Desktop:** O lado esquerdo (60%) abriga a visão estratégica de longo prazo, enquanto o lado direito (40%) preserva o extrato mensal de compras e o fluxo de pagamento com modal de ajuste de valor.
@@ -157,6 +168,7 @@ A integridade matemática do limite de cartões de crédito, o recálculo de mé
 O carregamento da SPA utiliza uma **Guarda de Tempo Limite (Timeout Guard)** de 2.5 segundos na inicialização. Caso a rede oscile, o sistema aborta a espera ativa de rede, carrega as preferências salvas no `localStorage` de forma síncrona e destrava a tela de carregamento, garantindo que o usuário nunca fique preso em loaders infinitos e eliminando piscadas de estilos.
 
 ### Segurança, Anonimização e Isolamento Multilocatário
+*   **Multi-Tenant com Cache STABLE no PostgreSQL:** O controle de visibilidade familiar e a consolidação de saldos são executados no banco de dados via Row-Level Security (RLS) apoiado por funções com diretiva `STABLE` e índices B-Tree compostos, garantindo a resolução de permissões piramidais em menos de 3 milissegundos sem sobrecarga de subconsultas.
 *   **Storage Tenant Isolation:** Toda a infraestrutura de arquivos e anexos de comprovantes no Supabase Storage utiliza **políticas RLS de isolamento de pastas criptograficamente vinculadas ao ID do usuário autenticado**, combinada com a substituição automatizada de nomes originais por UUIDs randômicos para neutralizar ataques de injeção de caminho (*Path Traversal*).
 *   **Sanitização de PII no Copilot:** O motor de IA higieniza previamente CPFs, e-mails, chaves Pix e sequências de cartões antes do envio do snapshot analítico (<300 tokens), protegendo a privacidade sob a LGPD.
 *   **Desmontagem Chaveada (`key={userId}`):** A árvore inteira de provedores e layouts é desmontada e recriada pelo React a cada troca de sessão/logout, garantindo zero vazamento de dados residuais em memória (*Session Bleeding*).
@@ -178,9 +190,3 @@ O carregamento da SPA utiliza uma **Guarda de Tempo Limite (Timeout Guard)** de 
 *   **Testes Automatizados:** Vitest (suíte completa de testes de amortização e cálculos financeiros)
 
 ---
-
-<div align="center">
-
-Feito com foco em integridade contábil, segurança da informação e performance de interface.
-
-</div>
