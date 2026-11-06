@@ -12,7 +12,7 @@
   </p>
 
   <p align="center">
-    <a href="https://finzza.com.br"><img src="https://img.shields.io/badge/Status-Plataforma_Ativa_%C2%B7_v4.0-10b981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status da Plataforma" /></a>
+    <a href="https://finzza.com.br"><img src="https://img.shields.io/badge/Status-Plataforma_Ativa_%C2%B7_v5.1-10b981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status da Plataforma" /></a>
     <img src="https://img.shields.io/badge/Next.js-15_%7C_Turbopack-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
     <img src="https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
     <img src="https://img.shields.io/badge/TypeScript-Strict_Mode-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -51,10 +51,10 @@ O **Finzza** foi construído sobre uma abordagem diferente: **Governança Ativa 
     <td width="50%" valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 22px;">
       <span style="display: inline-block; padding: 3px 10px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #818cf8; background-color: rgba(99, 102, 241, 0.12); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 9999px; margin-bottom: 12px;">Passado · Liquidação</span>
       <h3 style="color: #f0f6fc; margin: 8px 0 10px; font-size: 18px;">O que já aconteceu</h3>
-      <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">Registro exato e confiável de tudo o que entrou e saiu das suas contas.</p>
+      <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">Registro exato e auditável de tudo o que entrou e saiu das suas contas.</p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.7; padding-left: 20px; margin: 0;">
-        <li>Extratos bancários conciliados sem duplicidades</li>
-        <li>Reembolsos e estornos vinculados à despesa original</li>
+        <li>Central analítica com data de vencimento vs. pagamento e valor original vs. pago</li>
+        <li>Faturas pagas expansíveis em acordeão e reembolsos vinculados à despesa original</li>
         <li>Saldos consolidados por banco, cartão e dinheiro vivo</li>
       </ul>
     </td>
@@ -65,7 +65,7 @@ O **Finzza** foi construído sobre uma abordagem diferente: **Governança Ativa 
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.7; padding-left: 20px; margin: 0;">
         <li>Curva das próximas 12 faturas de todos os cartões</li>
         <li>Contas de água e luz calculadas pela média das últimas faturas</li>
-        <li>Contratos recorrentes e parcelamentos sempre à vista</li>
+        <li>Contratos recorrentes e cronograma completo de parcelamentos</li>
       </ul>
     </td>
   </tr>
@@ -88,14 +88,14 @@ Conheça em detalhes as ferramentas que fazem do Finzza um sistema completo para
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
         <span style="font-family: monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #818cf8;">Módulo 01</span>
       </div>
-      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Cockpit Estratégico de Cartões 60/40 &amp; Mesa em Lote</h3>
+      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Cockpit Estratégico de Cartões 60/40 &amp; Exportação Sob Medida</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
         Veja a fatura atual no centro do cartão com 12 meses de contexto ao lado.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Fatura e histórico juntos:</strong> Compare o ritmo de gastos com o limite total, separe o comprometido do disponível e consulte a fatura lateral sem sair da tela.</li>
-        <li><strong>Curva das próximas 12 faturas:</strong> Clique em qualquer mês para abrir o extrato correspondente e ver o Raio-X de categorias e lojas.</li>
+        <li><strong>Curva das próximas 12 faturas:</strong> Clique em qualquer mês para abrir o extrato correspondente, criar lançamentos direto na fatura e ver o Raio-X de categorias e lojas.</li>
         <li><strong>Mesa de Lançamento em Lote:</strong> Lance compras parceladas em até 60x usando apenas o teclado com atalhos <code>Enter</code> e <code>Ctrl + Enter</code>.</li>
+        <li><strong>Exportação personalizada (PDF e CSV):</strong> Baixe a fatura padrão ou personalize quais colunas incluir, a ordem das colunas (A, B, C...) e cabeçalho/rodapé com preview ao vivo.</li>
       </ul>
     </td>
     <td width="50%" valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 22px;">
@@ -118,28 +118,28 @@ Conheça em detalhes as ferramentas que fazem do Finzza um sistema completo para
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
         <span style="font-family: monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #818cf8;">Módulo 03</span>
       </div>
-      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Fluxo de Caixa Diário &amp; Contas por Média Móvel</h3>
+      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Central Analítica de Transações &amp; Fluxo de Caixa</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
-        O passado e os próximos compromissos organizados na mesma linha do tempo.
+        Controle contábil de contas pagas, a pagar, recebidas e em atraso com rastreabilidade completa.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Status temporais automáticos:</strong> Identifique em segundos o que está <em>Vencido</em>, <em>Hoje</em>, <em>Em breve</em> ou <em>Agendado</em>.</li>
-        <li><strong>Previsão de Água e Luz por Média Móvel:</strong> As contas de consumo são projetadas automaticamente com base na média das últimas 3 faturas pagas.</li>
-        <li><strong>Baixa em Lote:</strong> Dê baixa em contas e saldos com um único clique direto no ícone de status da movimentação.</li>
+        <li><strong>Planejado vs. Executado:</strong> Colunas redimensionáveis estilo planilha mostrando <em>Data de Vencimento</em>, <em>Valor Original</em>, <em>Data de Pagamento</em>, <em>Valor Pago</em> e motivo de juros/descontos.</li>
+        <li><strong>Faturas expansíveis e seleção com soma:</strong> Expanda os itens de uma fatura paga direto na tabela e marque múltiplas linhas para somar entradas, saídas e líquido na hora.</li>
+        <li><strong>Previsão de Água e Luz + Baixa em Lote:</strong> Contas de consumo projetadas pela média das últimas 3 faturas e baixa em lote com um clique no Caixa.</li>
       </ul>
     </td>
     <td width="50%" valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 22px;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
         <span style="font-family: monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #818cf8;">Módulo 04</span>
       </div>
-      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Importador Inteligente OFX &amp; CSV</h3>
+      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Importador Inteligente OFX &amp; CSV 2.0</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
-        Do extrato do banco ao caixa em segundos, sem entregar credenciais bancárias.
+        Do extrato do banco ao caixa em segundos, com recuperação automática contra imprevistos.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Click-to-Map Visual:</strong> Mapeie colunas de arquivos CSV com facilidade ou faça o upload direto do arquivo OFX fornecido pelo seu banco.</li>
-        <li><strong>Detecção de duplicidades:</strong> O sistema identifica compras já registradas e auto-propaga categorias conhecidas para evitar retrabalho.</li>
-        <li><strong>Sem faturas duplicadas:</strong> O pagamento da fatura no banco se conecta aos lançamentos do cartão sem contar as despesas duas vezes.</li>
+        <li><strong>Detecção automática e Click-to-Map:</strong> Identifica sozinho o início da tabela e separadores de arquivos CSV ou importa direto arquivos OFX.</li>
+        <li><strong>4 Tipos de Operação na Revisão:</strong> Classifique qualquer linha entre <em>Transação Normal</em>, <em>Reembolso</em>, <em>Transferência entre Contas</em> ou <em>Pagamento de Fatura</em>.</li>
+        <li><strong>Auto-Save Local de 24h:</strong> Se a energia cair ou o navegador fechar por acidente durante uma revisão grande, retome exatamente de onde parou.</li>
       </ul>
     </td>
   </tr>
@@ -148,14 +148,14 @@ Conheça em detalhes as ferramentas que fazem do Finzza um sistema completo para
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
         <span style="font-family: monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #818cf8;">Módulo 05</span>
       </div>
-      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Reembolsos Contábeis sem Distorção (<code>REFUND</code>)</h3>
+      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Reembolsos Contábeis (<code>REFUND</code>) &amp; Gráficos de BI</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
         Estornos e devoluções tratados do jeito certo, sem inflar suas receitas.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Vínculo direto com a despesa:</strong> Todo reembolso parcial ou total fica atrelado à compra que originou o estorno.</li>
+        <li><strong>Vínculo direto com a despesa:</strong> Todo reembolso parcial ou total (recebido ou agendado) fica atrelado à compra original com filtros e paginação.</li>
         <li><strong>Sem números inflados:</strong> O dinheiro volta para a conta bancária e reduz o gasto da categoria, sem entrar como um ganho falso de salário.</li>
-        <li><strong>Relatórios fiéis à realidade:</strong> Seus gráficos de orçamento e economia refletem apenas o dinheiro que realmente saiu e entrou.</li>
+        <li><strong>Painéis de Gráficos:</strong> Ritmo diário de caixa, evolução anual, matriz de custos fixos vs. variáveis, comprometimento futuro (12m) e auditoria de assinaturas.</li>
       </ul>
     </td>
     <td width="50%" valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 22px;">
@@ -180,26 +180,26 @@ Conheça em detalhes as ferramentas que fazem do Finzza um sistema completo para
       </div>
       <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Finzza Copilot (Inteligência Artificial)</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
-        Converse sobre suas finanças com contexto, agilidade e privacidade.
+        Converse sobre suas finanças e tire dúvidas de uso com contexto e privacidade.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Atalho global (<code>Ctrl + J</code>):</strong> Abra o Copilot de qualquer tela para pedir análises de hábitos, sugestões de economia e diagnósticos de custos.</li>
-        <li><strong>Proteção de dados pessoais:</strong> Nomes, documentos e informações sensíveis são ofuscados antes de qualquer análise do modelo de IA.</li>
-        <li><strong>Execução em Edge Functions:</strong> Respostas rápidas e atualizadas diretamente a partir do snapshot do seu mês.</li>
+        <li><strong>Atalho global (<code>Ctrl + J</code>):</strong> Abra o Copilot de qualquer tela para pedir análises de hábitos, diagnósticos de custos e guias passo a passo do sistema.</li>
+        <li><strong>Proteção de dados pessoais:</strong> Documentos e dados sensíveis são higienizados antes de qualquer análise, com suporte nativo ao Modo Discrição no chat.</li>
+        <li><strong>Memória de conversa por espaço:</strong> Contexto isolado entre seu Espaço Pessoal e o Espaço Familiar em Edge Functions de baixa latência.</li>
       </ul>
     </td>
     <td width="50%" valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 22px;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
         <span style="font-family: monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #818cf8;">Módulo 08</span>
       </div>
-      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Gerenciador Completo de Ativos &amp; Cadastros</h3>
+      <h3 style="color: #f0f6fc; margin: 4px 0 10px; font-size: 17px;">Gerenciador Completo &amp; Tags 2.0</h3>
       <p style="color: #9198a1; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px;">
         A organização que você precisa nos detalhes do dia a dia.
       </p>
       <ul style="color: #c9d1d9; font-size: 13px; line-height: 1.65; padding-left: 20px; margin: 0;">
-        <li><strong>Contas bancárias e Dinheiro Vivo:</strong> Cadastre agência/conta dos seus bancos e use uma carteira nativa para papel-moeda físico.</li>
-        <li><strong>Fornecedores e Modelos Rápidos:</strong> Salve lojas com máscara de CNPJ e crie modelos prontos para lançar despesas frequentes em 1 clique.</li>
-        <li><strong>Metas e Relatórios PDF:</strong> Acompanhe tetos de gastos por categoria e imprima resumos gerenciais e extratos detalhados quando precisar.</li>
+        <li><strong>Bancos, Dinheiro Vivo e Logos Automáticos:</strong> Reconhecimento instantâneo da logo do banco, agência/conta, histórico de ajustes de saldo e carteira de dinheiro físico.</li>
+        <li><strong>Tags 2.0 (Raio-X por Etiqueta):</strong> Clique em qualquer <code>#Tag</code> para abrir um cockpit exclusivo com gastos por categoria, fornecedores, evolução mensal e transações do projeto.</li>
+        <li><strong>Fornecedores e Modelos Rápidos Completos:</strong> Cadastre lojas com CNPJ/telefone e crie modelos rápidos com descrição, tags e observações prontas.</li>
       </ul>
     </td>
   </tr>
@@ -283,22 +283,22 @@ Comece no **Controle Pro** com 14 dias de teste grátis, sem precisar de cartão
     <tr>
       <td valign="top" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 20px; font-size: 13px; color: #c9d1d9;">
         <ul style="padding-left: 18px; margin: 0; line-height: 1.8;">
-          <li>1 Conta bancária e 1 Cartão</li>
+          <li>1 Conta bancária (+ Dinheiro Físico) e 1 Cartão</li>
           <li>Até 10 categorias e 30 fornecedores</li>
-          <li>Linha do tempo e fluxo de caixa</li>
-          <li>Relatórios de cartões de débito e crédito</li>
-          <li>Relatórios de BI e hábitos</li>
-          <li>Relatórios PDF para impressão</li>
+          <li>Central analítica de Transações e Caixa</li>
+          <li>Cockpit de cartões e exportação de faturas</li>
+          <li>Gráficos de BI, hábitos e Tags 2.0</li>
+          <li>Exportação de relatórios em PDF e CSV/Excel</li>
           <li>Modelos rápidos de lançamentos</li>
           <li>Simulador de projeções financeiras</li>
-          <li>Orçamentos mensais</li>
+          <li>Orçamentos e metas mensais</li>
         </ul>
       </td>
       <td valign="top" style="background-color: #1c2128; border: 1px solid rgba(99, 102, 241, 0.4); border-radius: 12px; padding: 20px; font-size: 13px; color: #f0f6fc;">
         <ul style="padding-left: 18px; margin: 0; line-height: 1.8;">
           <li><strong>Contas bancárias e Cartões ilimitados</strong></li>
           <li><strong>Categorias e Fornecedores ilimitados</strong></li>
-          <li><strong>Importador de Extratos (OFX e CSV)</strong></li>
+          <li><strong>Importador OFX/CSV 2.0 com Auto-Save</strong></li>
           <li><strong>Finzza Copilot (Inteligência Artificial)</strong></li>
           <li><strong>Lançamento rápido em lote até 60x</strong></li>
           <li><strong>Contas de consumo por média móvel</strong></li>
@@ -395,8 +395,8 @@ O Finzza foi desenvolvido com foco em velocidade, leveza e alta confiabilidade:
 </div>
 
 <p align="center" style="color: #9198a1; font-size: 13px;">
-  <a href="https://finzza.com.br" style="color: #818cf8; text-decoration: none;">Termos de Uso</a> · 
-  <a href="https://finzza.com.br" style="color: #818cf8; text-decoration: none;">Política de Privacidade (LGPD)</a> · 
+  <a href="https://finzza.com.br" style="color: #818cf8; text-decoration: none;">Termos de Uso</a> ·
+  <a href="https://finzza.com.br" style="color: #818cf8; text-decoration: none;">Política de Privacidade (LGPD)</a> ·
   <a href="https://finzza.com.br" style="color: #818cf8; text-decoration: none;">Canal de Feedback</a>
 </p>
 
